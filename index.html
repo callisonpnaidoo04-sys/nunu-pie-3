@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nunu Pie's Safe Place ❤️</title>
+<style>
+body{margin:0;font-family:Segoe UI,sans-serif;background:linear-gradient(180deg,#0f172a,#1e293b);color:#fff}
+.container{max-width:900px;margin:auto;padding:20px}
+.card{background:rgba(255,255,255,.08);padding:20px;border-radius:18px;margin:15px 0}
+button{padding:14px;border:none;border-radius:12px;cursor:pointer;margin:5px;font-weight:bold}
+.msg{min-height:220px}
+.hero{text-align:center}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="hero">
+<h1>❤️ Nunu Pie's Safe Place ❤️</h1>
+<p>If life is being rude again, you've come to the right place.</p>
+</div>
+
+<div class="card">
+<h2>💌 Message from Nu</h2>
+<p id="daily"></p>
+</div>
+
+<div class="card">
+<button onclick="show('miss')">🥺 Miss Nu</button>
+<button onclick="show('hug')">🤗 Virtual Hug</button>
+<button onclick="show('dream')">😱 Bad Dream</button>
+<button onclick="show('work')">💼 Work Stress</button>
+</div>
+
+<div class="card msg" id="msg">Click a button above ❤️</div>
+
+<div class="card" onclick="secret()" style="cursor:pointer;text-align:center">
+❤️ Secret Heart ❤️
+</div>
+</div>
+
+<script>
+const msgs=[
+"Nu is proud of you ❤️",
+"I love you papa 😘",
+"You've got this ❤️",
+"Take a breath. One step at a time YOU WILL BE A MILLIONAIRE.",
+"Nu misses you too ❤️"
+];
+document.getElementById('daily').innerHTML=msgs[Math.floor(Math.random()*msgs.length)];
+
+const data={
+miss:`📱 Incoming Message<br><br><b>From: Nu ❤️</b><br><br>Hey papa,<br><br>Just a reminder that you're loved, appreciated and adored .<br><br>you and me against the world ❤️`,
+hug:`🤗 Virtual Hug Loading...<br><br>10%<br>50%<br>99%<br><br>HUG DELIVERED ❤️`,
+dream:`No monsters under the bed (except  carli). No monsters in the cupboard. You're safe, Nunu Pie ❤️`,
+work:`No one is allowed to stress you out , YOU ARE KAVILAY NAIDOO. Take a breath. You're doing better than you think ❤️`
+};
+
+function show(k){document.getElementById('msg').innerHTML=data[k];}
+function secret(){
+document.getElementById('msg').innerHTML=`Hey Nunu Pie ❤️<br><br>I hope this little message makes you smile my love. I love you SO much.<br><br>Love,<br><b>Nu ❤️</b>`;
+}
+</script>
+</body>
+</html>
